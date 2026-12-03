@@ -4,6 +4,7 @@ local templates = {
     "#include <iostream>",
     "#include <string>",
     "#include <map>",
+    "#include <unordered_map>",
     "#include <vector>",
     "#include <algorithm>",
     "#include <iterator>",
